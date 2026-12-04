@@ -5,4 +5,4 @@ hpc/
 figures/
 data/
 results/
-workspace/
+workspace/*
