@@ -1,0 +1,8 @@
+*.m~
+._*
+*.DS_Store
+hpc/
+figures/
+data/
+results/
+workspace/
